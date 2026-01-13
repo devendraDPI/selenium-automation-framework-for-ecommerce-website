@@ -1,0 +1,407 @@
+2026-01-12 21:55:31 [main] WARN  TestNG - Ignoring duplicate listener : com.selenium.automation.framework.utils.TestListener
+2026-01-12 21:55:33 [TestNG-tests-1] INFO  TestListener - TEST STARTED: verifyHomePageUrl
+2026-01-12 21:55:33 [TestNG-tests-1] INFO  HomePage - Navigating to Home Page: https://automationteststore.com/
+2026-01-12 21:55:44 [TestNG-tests-1] INFO  TestListener - TEST PASSED: verifyHomePageUrl
+2026-01-12 21:55:44 [TestNG-tests-1] INFO  TestListener - TEST SUITE FINISHED
+2026-01-12 21:55:45 [TestNG-tests-1] INFO  TestListener - TEST STARTED: verifyUserRegistration
+2026-01-12 21:55:45 [TestNG-tests-1] INFO  HomePage - Navigating to Home Page: https://automationteststore.com/
+2026-01-12 21:55:50 [TestNG-tests-1] INFO  RegisterPage - Navigating to Register Page: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> link text: Login or register]
+2026-01-12 21:55:50 [TestNG-tests-1] INFO  RegisterPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> link text: Login or register]
+2026-01-12 21:55:52 [TestNG-tests-1] INFO  RegisterPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> xpath: //button[contains(@title,'Continue')]]
+2026-01-12 21:55:55 [TestNG-tests-1] INFO  RegisterPage - Entering personal details: First Name [Test], Last Name [User01], E-Mail [test.user01@demo.com]
+2026-01-12 21:55:55 [TestNG-tests-1] INFO  RegisterPage - Typing 'Test' into element: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> xpath: (/html/body/div/div[2]/div/div/div/div/form/div/fieldset/div/div/input)[1]]
+2026-01-12 21:55:55 [TestNG-tests-1] INFO  RegisterPage - Typing 'User01' into element: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> xpath: //input[contains(@name,'lastname')]]
+2026-01-12 21:55:55 [TestNG-tests-1] INFO  RegisterPage - Typing 'test.user011768235155031@demo.com' into element: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> xpath: //input[contains(@id,'email')]]
+2026-01-12 21:55:55 [TestNG-tests-1] INFO  RegisterPage - Entering address details: Address [101 MG Road, Bandra (W)], Country [India], Zip Code [400050], State [Maharashtra], City [Mumbai]
+2026-01-12 21:55:55 [TestNG-tests-1] INFO  RegisterPage - Typing '101 MG Road, Bandra (W)' into element: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> xpath: (//input[contains(@name,'address')])[1]]
+2026-01-12 21:55:55 [TestNG-tests-1] INFO  DropdownUtil - Selecting value 'India' from dropdown
+2026-01-12 21:55:55 [TestNG-tests-1] INFO  RegisterPage - Typing '400050' into element: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> id: AccountFrm_postcode]
+2026-01-12 21:55:55 [TestNG-tests-1] INFO  RegisterPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> id: AccountFrm_zone_id]
+2026-01-12 21:55:55 [TestNG-tests-1] INFO  DropdownUtil - Selecting value 'Maharashtra' from dropdown
+2026-01-12 21:55:55 [TestNG-tests-1] INFO  RegisterPage - Typing 'Mumbai' into element: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> id: AccountFrm_city]
+2026-01-12 21:55:55 [TestNG-tests-1] INFO  RegisterPage - Entering login details for user: test.user.01
+2026-01-12 21:55:56 [TestNG-tests-1] INFO  RegisterPage - Typing 'test.user011768235155031' into element: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> id: AccountFrm_loginname]
+2026-01-12 21:55:56 [TestNG-tests-1] INFO  RegisterPage - Typing 'tesT@User01.26' into element: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> id: AccountFrm_password]
+2026-01-12 21:55:56 [TestNG-tests-1] INFO  RegisterPage - Typing 'tesT@User01.26' into element: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> id: AccountFrm_confirm]
+2026-01-12 21:55:56 [TestNG-tests-1] INFO  RegisterPage - Checking Privacy Policy checkbox
+2026-01-12 21:55:56 [TestNG-tests-1] INFO  RegisterPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> xpath: //input[contains(@id,'AccountFrm_agree')]]
+2026-01-12 21:55:56 [TestNG-tests-1] INFO  RegisterPage - Clicking on Continue button
+2026-01-12 21:55:56 [TestNG-tests-1] INFO  RegisterPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (65030ad3b991350d9e2d5fd3f4cbe7f3)] -> xpath: //button[contains(@title,'Continue')]]
+2026-01-12 21:56:00 [TestNG-tests-1] INFO  RegisterPage - Register success message displayed: true
+2026-01-12 21:56:00 [TestNG-tests-1] INFO  TestListener - TEST PASSED: verifyUserRegistration
+2026-01-12 21:56:01 [TestNG-tests-1] INFO  TestListener - TEST STARTED: verifyUserLogin
+2026-01-12 21:56:01 [TestNG-tests-1] INFO  HomePage - Navigating to Home Page: https://automationteststore.com/
+2026-01-12 21:56:05 [TestNG-tests-1] INFO  LoginPage - Navigating to Login Page: [[EdgeDriver: MicrosoftEdge on windows (0dc8fe35d5a9518457b6156136fac330)] -> link text: Login or register]
+2026-01-12 21:56:05 [TestNG-tests-1] INFO  LoginPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (0dc8fe35d5a9518457b6156136fac330)] -> link text: Login or register]
+2026-01-12 21:56:07 [TestNG-tests-1] INFO  LoginPage - Logging in user with email: test.user011768235155031
+2026-01-12 21:56:07 [TestNG-tests-1] INFO  LoginPage - Typing 'test.user011768235155031' into element: [[EdgeDriver: MicrosoftEdge on windows (0dc8fe35d5a9518457b6156136fac330)] -> id: loginFrm_loginname]
+2026-01-12 21:56:07 [TestNG-tests-1] INFO  LoginPage - Typing 'tesT@User01.26' into element: [[EdgeDriver: MicrosoftEdge on windows (0dc8fe35d5a9518457b6156136fac330)] -> name: password]
+2026-01-12 21:56:07 [TestNG-tests-1] INFO  LoginPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (0dc8fe35d5a9518457b6156136fac330)] -> css selector: button[title='Login']]
+2026-01-12 21:56:09 [TestNG-tests-1] INFO  LoginPage - Login message displayed: true
+2026-01-12 21:56:09 [TestNG-tests-1] INFO  TestListener - TEST PASSED: verifyUserLogin
+2026-01-12 21:56:10 [TestNG-tests-1] INFO  TestListener - TEST STARTED: verifyProductCheckout
+2026-01-12 21:56:10 [TestNG-tests-1] INFO  HomePage - Navigating to Home Page: https://automationteststore.com/
+2026-01-12 21:56:14 [TestNG-tests-1] INFO  LoginPage - Navigating to Login Page: [[EdgeDriver: MicrosoftEdge on windows (fbceb9851e819c2bf33fcd2f0f64d4db)] -> link text: Login or register]
+2026-01-12 21:56:14 [TestNG-tests-1] INFO  LoginPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (fbceb9851e819c2bf33fcd2f0f64d4db)] -> link text: Login or register]
+2026-01-12 21:56:16 [TestNG-tests-1] INFO  LoginPage - Logging in user with email: test.user011768235155031
+2026-01-12 21:56:16 [TestNG-tests-1] INFO  LoginPage - Typing 'test.user011768235155031' into element: [[EdgeDriver: MicrosoftEdge on windows (fbceb9851e819c2bf33fcd2f0f64d4db)] -> id: loginFrm_loginname]
+2026-01-12 21:56:16 [TestNG-tests-1] INFO  LoginPage - Typing 'tesT@User01.26' into element: [[EdgeDriver: MicrosoftEdge on windows (fbceb9851e819c2bf33fcd2f0f64d4db)] -> name: password]
+2026-01-12 21:56:16 [TestNG-tests-1] INFO  LoginPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (fbceb9851e819c2bf33fcd2f0f64d4db)] -> css selector: button[title='Login']]
+2026-01-12 21:56:18 [TestNG-tests-1] INFO  LoginPage - Login message displayed: true
+2026-01-12 21:56:18 [TestNG-tests-1] INFO  HomePage - Navigating to Home Page: https://automationteststore.com/
+2026-01-12 21:56:21 [TestNG-tests-1] INFO  HomePage - Searching for product: The Miracle Morning
+2026-01-12 21:56:21 [TestNG-tests-1] INFO  HomePage - Typing 'The Miracle Morning' into element: [[EdgeDriver: MicrosoftEdge on windows (fbceb9851e819c2bf33fcd2f0f64d4db)] -> id: filter_keyword]
+2026-01-12 21:56:21 [TestNG-tests-1] INFO  HomePage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (fbceb9851e819c2bf33fcd2f0f64d4db)] -> xpath: //div[contains(@class,'button-in-search')]]
+2026-01-12 21:56:23 [TestNG-tests-1] INFO  ProductDetailsPage - Adding product to cart
+2026-01-12 21:56:23 [TestNG-tests-1] INFO  ProductDetailsPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (fbceb9851e819c2bf33fcd2f0f64d4db)] -> xpath: //a[contains(@class,'cart')]]
+2026-01-12 21:56:26 [TestNG-tests-1] INFO  ShoppingCartPage - Clicking on Checkout button
+2026-01-12 21:56:26 [TestNG-tests-1] INFO  ShoppingCartPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (fbceb9851e819c2bf33fcd2f0f64d4db)] -> id: cart_checkout1]
+2026-01-12 21:56:29 [TestNG-tests-1] INFO  CheckoutPage - Clicking on Confirm Order button
+2026-01-12 21:56:29 [TestNG-tests-1] INFO  CheckoutPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (fbceb9851e819c2bf33fcd2f0f64d4db)] -> id: checkout_btn]
+2026-01-12 21:56:34 [TestNG-tests-1] INFO  CheckoutPage - Order placed success message displayed: true
+2026-01-12 21:56:34 [TestNG-tests-1] INFO  TestListener - TEST PASSED: verifyProductCheckout
+2026-01-12 21:56:35 [TestNG-tests-1] INFO  TestListener - TEST STARTED: verifyUserLogout
+2026-01-12 21:56:35 [TestNG-tests-1] INFO  HomePage - Navigating to Home Page: https://automationteststore.com/
+2026-01-12 21:56:40 [TestNG-tests-1] INFO  LoginPage - Navigating to Login Page: [[EdgeDriver: MicrosoftEdge on windows (3c5f99b1c102084199e876dcd41d4e79)] -> link text: Login or register]
+2026-01-12 21:56:40 [TestNG-tests-1] INFO  LoginPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (3c5f99b1c102084199e876dcd41d4e79)] -> link text: Login or register]
+2026-01-12 21:56:41 [TestNG-tests-1] INFO  LoginPage - Logging in user with email: test.user011768235155031
+2026-01-12 21:56:41 [TestNG-tests-1] INFO  LoginPage - Typing 'test.user011768235155031' into element: [[EdgeDriver: MicrosoftEdge on windows (3c5f99b1c102084199e876dcd41d4e79)] -> id: loginFrm_loginname]
+2026-01-12 21:56:41 [TestNG-tests-1] INFO  LoginPage - Typing 'tesT@User01.26' into element: [[EdgeDriver: MicrosoftEdge on windows (3c5f99b1c102084199e876dcd41d4e79)] -> name: password]
+2026-01-12 21:56:41 [TestNG-tests-1] INFO  LoginPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (3c5f99b1c102084199e876dcd41d4e79)] -> css selector: button[title='Login']]
+2026-01-12 21:56:44 [TestNG-tests-1] INFO  LoginPage - Login message displayed: true
+2026-01-12 21:56:44 [TestNG-tests-1] INFO  HomePage - Logging out user
+2026-01-12 21:56:44 [TestNG-tests-1] INFO  ActionsUtil - Hover over element: [[EdgeDriver: MicrosoftEdge on windows (3c5f99b1c102084199e876dcd41d4e79)] -> xpath: //span[contains(text(),'Account')]//parent::a]
+2026-01-12 21:56:44 [TestNG-tests-1] INFO  HomePage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (3c5f99b1c102084199e876dcd41d4e79)] -> xpath: (//a[contains(@href,'logout')])[2]]
+2026-01-12 21:56:46 [TestNG-tests-1] INFO  HomePage - Logout success message displayed: true
+2026-01-12 21:56:46 [TestNG-tests-1] INFO  TestListener - TEST PASSED: verifyUserLogout
+2026-01-12 21:56:46 [TestNG-tests-1] INFO  TestListener - TEST SUITE FINISHED
+2026-01-12 21:56:47 [TestNG-tests-1] INFO  TestListener - TEST STARTED: registerFlow
+2026-01-12 21:56:47 [TestNG-tests-1] INFO  HomePage - Navigating to Home Page: https://automationteststore.com/
+2026-01-12 21:56:51 [TestNG-tests-1] INFO  RegisterPage - Navigating to Register Page: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> link text: Login or register]
+2026-01-12 21:56:51 [TestNG-tests-1] INFO  RegisterPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> link text: Login or register]
+2026-01-12 21:56:53 [TestNG-tests-1] INFO  RegisterPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> xpath: //button[contains(@title,'Continue')]]
+2026-01-12 21:56:55 [TestNG-tests-1] INFO  RegisterPage - Entering personal details: First Name [Test], Last Name [User01], E-Mail [test.user01@demo.com]
+2026-01-12 21:56:55 [TestNG-tests-1] INFO  RegisterPage - Typing 'Test' into element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> xpath: (/html/body/div/div[2]/div/div/div/div/form/div/fieldset/div/div/input)[1]]
+2026-01-12 21:56:55 [TestNG-tests-1] INFO  RegisterPage - Typing 'User01' into element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> xpath: //input[contains(@name,'lastname')]]
+2026-01-12 21:56:55 [TestNG-tests-1] INFO  RegisterPage - Typing 'test.user011768235215625@demo.com' into element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> xpath: //input[contains(@id,'email')]]
+2026-01-12 21:56:55 [TestNG-tests-1] INFO  RegisterPage - Entering address details: Address [101 MG Road, Bandra (W)], Country [India], Zip Code [400050], State [Maharashtra], City [Mumbai]
+2026-01-12 21:56:55 [TestNG-tests-1] INFO  RegisterPage - Typing '101 MG Road, Bandra (W)' into element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> xpath: (//input[contains(@name,'address')])[1]]
+2026-01-12 21:56:55 [TestNG-tests-1] INFO  DropdownUtil - Selecting value 'India' from dropdown
+2026-01-12 21:56:56 [TestNG-tests-1] INFO  RegisterPage - Typing '400050' into element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> id: AccountFrm_postcode]
+2026-01-12 21:56:56 [TestNG-tests-1] INFO  RegisterPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> id: AccountFrm_zone_id]
+2026-01-12 21:56:56 [TestNG-tests-1] INFO  DropdownUtil - Selecting value 'Maharashtra' from dropdown
+2026-01-12 21:56:56 [TestNG-tests-1] INFO  RegisterPage - Typing 'Mumbai' into element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> id: AccountFrm_city]
+2026-01-12 21:56:56 [TestNG-tests-1] INFO  RegisterPage - Entering login details for user: test.user.01
+2026-01-12 21:56:56 [TestNG-tests-1] INFO  RegisterPage - Typing 'test.user011768235215625' into element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> id: AccountFrm_loginname]
+2026-01-12 21:56:56 [TestNG-tests-1] INFO  RegisterPage - Typing 'tesT@User01.26' into element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> id: AccountFrm_password]
+2026-01-12 21:56:56 [TestNG-tests-1] INFO  RegisterPage - Typing 'tesT@User01.26' into element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> id: AccountFrm_confirm]
+2026-01-12 21:56:56 [TestNG-tests-1] INFO  RegisterPage - Checking Privacy Policy checkbox
+2026-01-12 21:56:56 [TestNG-tests-1] INFO  RegisterPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> xpath: //input[contains(@id,'AccountFrm_agree')]]
+2026-01-12 21:56:56 [TestNG-tests-1] INFO  RegisterPage - Clicking on Continue button
+2026-01-12 21:56:56 [TestNG-tests-1] INFO  RegisterPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> xpath: //button[contains(@title,'Continue')]]
+2026-01-12 21:57:01 [TestNG-tests-1] INFO  RegisterPage - Register success message displayed: true
+2026-01-12 21:57:01 [TestNG-tests-1] INFO  HomePage - Logging out user
+2026-01-12 21:57:01 [TestNG-tests-1] INFO  ActionsUtil - Hover over element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> xpath: //span[contains(text(),'Account')]//parent::a]
+2026-01-12 21:57:01 [TestNG-tests-1] INFO  HomePage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> xpath: (//a[contains(@href,'logout')])[2]]
+2026-01-12 21:57:04 [TestNG-tests-1] INFO  HomePage - Logout success message displayed: true
+2026-01-12 21:57:04 [TestNG-tests-1] INFO  TestListener - TEST PASSED: registerFlow
+2026-01-12 21:57:04 [TestNG-tests-1] INFO  TestListener - TEST STARTED: loginFlow
+2026-01-12 21:57:04 [TestNG-tests-1] INFO  HomePage - Navigating to Home Page: https://automationteststore.com/
+2026-01-12 21:57:06 [TestNG-tests-1] INFO  LoginPage - Navigating to Login Page: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> link text: Login or register]
+2026-01-12 21:57:06 [TestNG-tests-1] INFO  LoginPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> link text: Login or register]
+2026-01-12 21:57:08 [TestNG-tests-1] INFO  LoginPage - Logging in user with email: test.user011768235215625
+2026-01-12 21:57:08 [TestNG-tests-1] INFO  LoginPage - Typing 'test.user011768235215625' into element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> id: loginFrm_loginname]
+2026-01-12 21:57:08 [TestNG-tests-1] INFO  LoginPage - Typing 'tesT@User01.26' into element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> name: password]
+2026-01-12 21:57:08 [TestNG-tests-1] INFO  LoginPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> css selector: button[title='Login']]
+2026-01-12 21:57:11 [TestNG-tests-1] INFO  LoginPage - Login message displayed: true
+2026-01-12 21:57:11 [TestNG-tests-1] INFO  TestListener - TEST PASSED: loginFlow
+2026-01-12 21:57:11 [TestNG-tests-1] INFO  TestListener - TEST STARTED: addProductAndCheckoutFlow
+2026-01-12 21:57:11 [TestNG-tests-1] INFO  HomePage - Navigating to Home Page: https://automationteststore.com/
+2026-01-12 21:57:13 [TestNG-tests-1] INFO  HomePage - Searching for product: The Miracle Morning
+2026-01-12 21:57:13 [TestNG-tests-1] INFO  HomePage - Typing 'The Miracle Morning' into element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> id: filter_keyword]
+2026-01-12 21:57:13 [TestNG-tests-1] INFO  HomePage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> xpath: //div[contains(@class,'button-in-search')]]
+2026-01-12 21:57:16 [TestNG-tests-1] INFO  ProductDetailsPage - Adding product to cart
+2026-01-12 21:57:16 [TestNG-tests-1] INFO  ProductDetailsPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> xpath: //a[contains(@class,'cart')]]
+2026-01-12 21:57:18 [TestNG-tests-1] INFO  ShoppingCartPage - Clicking on Checkout button
+2026-01-12 21:57:18 [TestNG-tests-1] INFO  ShoppingCartPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> id: cart_checkout1]
+2026-01-12 21:57:21 [TestNG-tests-1] INFO  CheckoutPage - Clicking on Confirm Order button
+2026-01-12 21:57:21 [TestNG-tests-1] INFO  CheckoutPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> id: checkout_btn]
+2026-01-12 21:57:26 [TestNG-tests-1] INFO  CheckoutPage - Order placed success message displayed: true
+2026-01-12 21:57:26 [TestNG-tests-1] INFO  TestListener - TEST PASSED: addProductAndCheckoutFlow
+2026-01-12 21:57:26 [TestNG-tests-1] INFO  TestListener - TEST STARTED: logoutFlow
+2026-01-12 21:57:26 [TestNG-tests-1] INFO  HomePage - Navigating to Home Page: https://automationteststore.com/
+2026-01-12 21:57:29 [TestNG-tests-1] INFO  HomePage - Logging out user
+2026-01-12 21:57:29 [TestNG-tests-1] INFO  ActionsUtil - Hover over element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> xpath: //span[contains(text(),'Account')]//parent::a]
+2026-01-12 21:57:29 [TestNG-tests-1] INFO  HomePage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (f4b72ccb5dd223541d10e91d7d420c18)] -> xpath: (//a[contains(@href,'logout')])[2]]
+2026-01-12 21:57:31 [TestNG-tests-1] INFO  HomePage - Logout success message displayed: true
+2026-01-12 21:57:31 [TestNG-tests-1] INFO  TestListener - TEST PASSED: logoutFlow
+2026-01-12 21:57:32 [TestNG-tests-1] INFO  TestListener - TEST SUITE FINISHED
+2026-01-12 21:57:32 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testAlertDemo
+2026-01-12 21:57:32 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Opening UI Test Automation Playground for demo
+2026-01-12 21:57:35 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Locating and clicking on 'click' link
+2026-01-12 21:57:36 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Locating and clicking on 'Alert' button
+2026-01-12 21:57:36 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Switching context to alert
+2026-01-12 21:57:36 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Accepting the alert
+2026-01-12 21:57:36 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Demo: alert: success
+2026-01-12 21:57:36 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testAlertDemo
+2026-01-12 21:57:37 [TestNG-tests-1] INFO  ElementHandlingTest - Opening UI Test Automation Playground for demo
+2026-01-12 21:57:40 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testClickDemo
+2026-01-12 21:57:40 [TestNG-tests-1] INFO  ElementHandlingTest - Locating and clicking on 'click' link
+2026-01-12 21:57:40 [TestNG-tests-1] INFO  ElementHandlingTest - Locating and clicking on 'Button That Ignores DOM Click Event' Button
+2026-01-12 21:57:40 [TestNG-tests-1] INFO  ElementHandlingTest - Waiting until the button color changes to green
+2026-01-12 21:57:40 [TestNG-tests-1] INFO  ElementHandlingTest - Demo: click() method: success
+2026-01-12 21:57:40 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testClickDemo
+2026-01-12 21:57:41 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Opening QA Playground for demo
+2026-01-12 21:57:43 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testHoverDemo
+2026-01-12 21:57:43 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Locating and clicking on 'Mouse Hover' link
+2026-01-12 21:57:44 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Hovering over product image
+2026-01-12 21:57:44 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Is price displayed after hover action
+2026-01-12 21:57:44 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Demo: hover: success
+2026-01-12 21:57:44 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testHoverDemo
+2026-01-12 21:57:44 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Opening QA Playground for demo
+2026-01-12 21:57:44 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testDragAndDropDemo
+2026-01-12 21:57:44 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Locating and clicking on 'Mouse Hover' link
+2026-01-12 21:57:45 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Locating first and second elements in the list
+2026-01-12 21:57:45 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Dragging first element and dropping it over the second element
+2026-01-12 21:57:46 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Verifying that elements have swapped positions
+2026-01-12 21:57:46 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Demo: drag and drop: success
+2026-01-12 21:57:46 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testDragAndDropDemo
+2026-01-12 21:57:46 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testIFrameDemo
+2026-01-12 21:57:46 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Opening QA Playground for demo
+2026-01-12 21:57:47 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Locating and clicking on 'Nested IFrame' link
+2026-01-12 21:57:48 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Switching context to first level iframe
+2026-01-12 21:57:48 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Switching context to second level iframe
+2026-01-12 21:57:48 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - clicking on 'Click Me' button
+2026-01-12 21:57:48 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Switching context to default
+2026-01-12 21:57:48 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Demo: IFrame: success
+2026-01-12 21:57:48 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testIFrameDemo
+2026-01-12 21:57:48 [TestNG-tests-1] INFO  ElementHandlingTest - Opening UI Test Automation Playground for demo
+2026-01-12 21:57:49 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testSendKeysDemo
+2026-01-12 21:57:49 [TestNG-tests-1] INFO  ElementHandlingTest - Locating and clicking on 'Text input' link
+2026-01-12 21:57:49 [TestNG-tests-1] INFO  ElementHandlingTest - Locating and typing text message into textbox
+2026-01-12 21:57:50 [TestNG-tests-1] INFO  ElementHandlingTest - Locating and clicking on button
+2026-01-12 21:57:50 [TestNG-tests-1] INFO  ElementHandlingTest - Locating and verifying button text changed
+2026-01-12 21:57:50 [TestNG-tests-1] INFO  ElementHandlingTest - Demo: sendKeys() method: success
+2026-01-12 21:57:50 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testSendKeysDemo
+2026-01-12 21:57:50 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Opening QA Playground for demo
+2026-01-12 21:57:50 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testDoubleClickDemo
+2026-01-12 21:57:52 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Locating and clicking on 'Double Click' label
+2026-01-12 21:57:52 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Locating and clicking on 'Double Click' label
+2026-01-12 21:57:52 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Double clicking on text
+2026-01-12 21:57:52 [TestNG-tests-1] INFO  ActionsClassAdvancedInteractionsTest - Demo: double click: success
+2026-01-12 21:57:52 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testDoubleClickDemo
+2026-01-12 21:57:52 [TestNG-tests-1] INFO  ElementHandlingTest - Opening UI Test Automation Playground for demo
+2026-01-12 21:57:53 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testGetTextDemo
+2026-01-12 21:57:53 [TestNG-tests-1] INFO  ElementHandlingTest - Locating and clicking on 'Verify Text' link
+2026-01-12 21:57:54 [TestNG-tests-1] INFO  ElementHandlingTest - Locating text message
+2026-01-12 21:57:54 [TestNG-tests-1] INFO  ElementHandlingTest - Demo: getText() method: success
+2026-01-12 21:57:54 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testGetTextDemo
+2026-01-12 21:57:54 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testWindowHandlingDemo
+2026-01-12 21:57:54 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Opening QA Playground for demo
+2026-01-12 21:57:54 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Locating and clicking on 'New Tab' link
+2026-01-12 21:57:54 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Clicking on new tab button
+2026-01-12 21:57:55 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Switching windows
+2026-01-12 21:57:55 [TestNG-tests-1] INFO  AlertIFrameWindowsTest - Demo: window handling: success
+2026-01-12 21:57:55 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testWindowHandlingDemo
+2026-01-12 21:57:55 [TestNG-tests-1] INFO  ElementHandlingTest - Opening UI Test Automation Playground for demo
+2026-01-12 21:57:56 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testGetAttributeDemo
+2026-01-12 21:57:56 [TestNG-tests-1] INFO  ElementHandlingTest - Locating and clicking on 'Class Attribute' link
+2026-01-12 21:57:56 [TestNG-tests-1] INFO  ElementHandlingTest - Locating blue button
+2026-01-12 21:57:56 [TestNG-tests-1] INFO  ElementHandlingTest - Demo: getAttribute() method: success
+2026-01-12 21:57:56 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testGetAttributeDemo
+2026-01-12 21:57:57 [TestNG-tests-1] INFO  TestListener - TEST SUITE FINISHED
+2026-01-12 21:57:58 [TestNG-tests-1] INFO  WaitTest - Opening the-internet herokuapp for demo
+2026-01-12 21:58:01 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testImplicitWaitTest
+2026-01-12 21:58:01 [TestNG-tests-1] INFO  WaitTest - Locating and clicking on 'Example 1' link
+2026-01-12 21:58:01 [TestNG-tests-1] INFO  WaitTest - Applying 5s implicit wait
+2026-01-12 21:58:01 [TestNG-tests-1] INFO  WaitTest - Locating and clicking start button it
+2026-01-12 21:58:01 [TestNG-tests-1] INFO  WaitTest - Locating text appeared after button click
+2026-01-12 21:58:01 [TestNG-tests-1] ERROR TestListener - TEST FAILED: testImplicitWaitTest
+2026-01-12 21:58:01 [TestNG-tests-1] INFO  WaitTest - Opening the-internet herokuapp for demo
+2026-01-12 21:58:02 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testExplicitWaitTest
+2026-01-12 21:58:02 [TestNG-tests-1] INFO  WaitTest - Locating and clicking on 'Example 1' link
+2026-01-12 21:58:02 [TestNG-tests-1] INFO  WaitTest - Locating and clicking start button it
+2026-01-12 21:58:02 [TestNG-tests-1] INFO  WaitTest - Waiting for element to visible then getting text from it
+2026-01-12 21:58:02 [TestNG-tests-1] INFO  WaitTest - Locating text appeared after button click
+2026-01-12 21:58:07 [TestNG-tests-1] INFO  WaitTest - Demo: explicit wait: success
+2026-01-12 21:58:07 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testExplicitWaitTest
+2026-01-12 21:58:07 [TestNG-tests-1] INFO  TestListener - TEST SUITE FINISHED
+2026-01-12 21:58:08 [TestNG-tests-1] INFO  RetryTest - Opening UI Test Automation Playground for demo
+2026-01-12 21:58:11 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testRetryLogicDemo
+2026-01-12 21:58:11 [TestNG-tests-1] INFO  RetryTest - Locating and clicking on non existing element
+2026-01-12 21:58:11 [TestNG-tests-1] INFO  RetryTest - Opening UI Test Automation Playground for demo
+2026-01-12 21:58:12 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testRetryLogicDemo
+2026-01-12 21:58:12 [TestNG-tests-1] INFO  RetryTest - Locating and clicking on non existing element
+2026-01-12 21:58:12 [TestNG-tests-1] INFO  RetryTest - Opening UI Test Automation Playground for demo
+2026-01-12 21:58:12 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testRetryLogicDemo
+2026-01-12 21:58:12 [TestNG-tests-1] INFO  RetryTest - Locating and clicking on non existing element
+2026-01-12 21:58:12 [TestNG-tests-1] INFO  RetryTest - Opening UI Test Automation Playground for demo
+2026-01-12 21:58:13 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testRetryLogicDemo
+2026-01-12 21:58:13 [TestNG-tests-1] INFO  RetryTest - Locating and clicking on non existing element
+2026-01-12 21:58:13 [TestNG-tests-1] ERROR TestListener - TEST FAILED: testRetryLogicDemo
+2026-01-12 21:58:13 [TestNG-tests-1] INFO  TestListener - TEST SUITE FINISHED
+2026-01-12 21:58:14 [TestNG-tests-1] INFO  SeleniumFeatureTest - Opening the-internet herokuapp for demo
+2026-01-12 21:58:18 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testRelativeLocatorDemo
+2026-01-12 21:58:18 [TestNG-tests-1] INFO  SeleniumFeatureTest - Locating element
+2026-01-12 21:58:18 [TestNG-tests-1] INFO  SeleniumFeatureTest - Locating below element
+2026-01-12 21:58:18 [TestNG-tests-1] INFO  SeleniumFeatureTest - Demo: relative locator: success
+2026-01-12 21:58:18 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testRelativeLocatorDemo
+2026-01-12 21:58:18 [TestNG-tests-1] INFO  SeleniumFeatureTest - Opening the-internet herokuapp for demo
+2026-01-12 21:58:18 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testCDPDemo
+2026-01-12 21:58:18 [TestNG-tests-1] ERROR SeleniumFeatureTest - Failed to demonstrate cdp demo
+java.lang.ClassCastException: class org.openqa.selenium.edge.EdgeDriver cannot be cast to class org.openqa.selenium.chrome.ChromeDriver (org.openqa.selenium.edge.EdgeDriver and org.openqa.selenium.chrome.ChromeDriver are in unnamed module of loader 'app')
+	at com.selenium.automation.framework.tests.demo.SeleniumFeatureTest.testCDPDemo(SeleniumFeatureTest.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2026-01-12 21:58:18 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testCDPDemo
+2026-01-12 21:58:18 [TestNG-tests-1] INFO  SeleniumFeatureTest - Opening the-internet herokuapp for demo
+2026-01-12 21:58:19 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testBlockContentDemo
+2026-01-12 21:58:19 [TestNG-tests-1] ERROR SeleniumFeatureTest - Failed to demonstrate block content demo
+java.lang.ClassCastException: class org.openqa.selenium.edge.EdgeDriver cannot be cast to class org.openqa.selenium.chrome.ChromeDriver (org.openqa.selenium.edge.EdgeDriver and org.openqa.selenium.chrome.ChromeDriver are in unnamed module of loader 'app')
+	at com.selenium.automation.framework.tests.demo.SeleniumFeatureTest.testBlockContentDemo(SeleniumFeatureTest.java:83)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2026-01-12 21:58:19 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testBlockContentDemo
+2026-01-12 21:58:19 [TestNG-tests-1] INFO  SeleniumFeatureTest - Opening the-internet herokuapp for demo
+2026-01-12 21:58:19 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testMonitorNetworkDemo
+2026-01-12 21:58:19 [TestNG-tests-1] ERROR SeleniumFeatureTest - Failed to demonstrate monitor network demo
+java.lang.ClassCastException: class org.openqa.selenium.edge.EdgeDriver cannot be cast to class org.openqa.selenium.chrome.ChromeDriver (org.openqa.selenium.edge.EdgeDriver and org.openqa.selenium.chrome.ChromeDriver are in unnamed module of loader 'app')
+	at com.selenium.automation.framework.tests.demo.SeleniumFeatureTest.testMonitorNetworkDemo(SeleniumFeatureTest.java:105)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2026-01-12 21:58:19 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testMonitorNetworkDemo
+2026-01-12 21:58:19 [TestNG-tests-1] INFO  SeleniumFeatureTest - Opening the-internet herokuapp for demo
+2026-01-12 21:58:19 [TestNG-tests-1] INFO  TestListener - TEST STARTED: testMultiTabDemo
+2026-01-12 21:58:19 [TestNG-tests-1] INFO  SeleniumFeatureTest - Switching context to new tab
+2026-01-12 21:58:19 [TestNG-tests-1] INFO  SeleniumFeatureTest - Navigating to url
+2026-01-12 21:58:24 [TestNG-tests-1] INFO  SeleniumFeatureTest - Switching context to new window
+2026-01-12 21:58:24 [TestNG-tests-1] INFO  SeleniumFeatureTest - Navigating to url
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST PASSED: testMultiTabDemo
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST SUITE FINISHED
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  PriorityGroupsDependsOnTest - setUp
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  TestListener - TEST STARTED: test01
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  PriorityGroupsDependsOnTest - Running test 01
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  TestListener - TEST PASSED: test01
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  PriorityGroupsDependsOnTest - tearDown
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  PriorityGroupsDependsOnTest - setUp
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  TestListener - TEST STARTED: test02
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  PriorityGroupsDependsOnTest - Running test 02
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  TestListener - TEST PASSED: test02
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  PriorityGroupsDependsOnTest - tearDown
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  PriorityGroupsDependsOnTest - setUp
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  TestListener - TEST STARTED: test03
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  PriorityGroupsDependsOnTest - Running test 03
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  TestListener - TEST PASSED: test03
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  PriorityGroupsDependsOnTest - tearDown
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  PriorityGroupsDependsOnTest - setUp
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  TestListener - TEST STARTED: test04
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  PriorityGroupsDependsOnTest - Running test 04
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  TestListener - TEST PASSED: test04
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  PriorityGroupsDependsOnTest - tearDown
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  DataProviderTest - Logging application with Login Name: ['test.user.01'], Password: ['tesT@User01.26']
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  DataProviderTest - Logging application with Login Name: [''], Password: ['tesT@User01.26']
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  DataProviderTest - Logging application with Login Name: ['test.user.01'], Password: ['']
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  DataProviderTest - Logging application with Login Name: [''], Password: ['']
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  DataProviderTest - Logging application with Login Name: ['null'], Password: ['tesT@User01.26']
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  DataProviderTest - Logging application with Login Name: ['test.user.01'], Password: ['null']
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  DataProviderTest - Logging application with Login Name: ['null'], Password: ['null']
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  DataProviderTest - Logging application with Login Name: [''], Password: ['null']
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  DataProviderTest - Logging application with Login Name: ['null'], Password: ['']
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  DataProviderTest - Logging application with Login Name: ['test.user.02'], Password: ['tesT@User02.26']
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-01-12 21:58:25 [TestNG-tests-2] INFO  TestListener - TEST SUITE FINISHED
+2026-01-12 21:58:25 [TestNG-tests-1] INFO  TestListener - TEST SUITE FINISHED
+2026-01-12 21:58:30 [TestNG-tests-2] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-01-12 21:58:30 [TestNG-tests-2] INFO  ExcelDataProviderTest - Logging application with Login Name: ['test.user.01'], Password: ['tesT@User01.26']
+2026-01-12 21:58:30 [TestNG-tests-2] INFO  HomePage - Navigating to Home Page: https://automationteststore.com/
+2026-01-12 21:58:32 [TestNG-tests-2] INFO  LoginPage - Navigating to Login Page: [[EdgeDriver: MicrosoftEdge on windows (e8c859c7abc3a41a78c4ebbfc9b54da8)] -> link text: Login or register]
+2026-01-12 21:58:32 [TestNG-tests-2] INFO  LoginPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (e8c859c7abc3a41a78c4ebbfc9b54da8)] -> link text: Login or register]
+2026-01-12 21:58:34 [TestNG-tests-2] INFO  LoginPage - Logging in user with email: test.user.01
+2026-01-12 21:58:34 [TestNG-tests-2] INFO  LoginPage - Typing 'test.user.01' into element: [[EdgeDriver: MicrosoftEdge on windows (e8c859c7abc3a41a78c4ebbfc9b54da8)] -> id: loginFrm_loginname]
+2026-01-12 21:58:34 [TestNG-tests-2] INFO  LoginPage - Typing 'tesT@User01.26' into element: [[EdgeDriver: MicrosoftEdge on windows (e8c859c7abc3a41a78c4ebbfc9b54da8)] -> name: password]
+2026-01-12 21:58:34 [TestNG-tests-2] INFO  LoginPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (e8c859c7abc3a41a78c4ebbfc9b54da8)] -> css selector: button[title='Login']]
+2026-01-12 21:58:36 [TestNG-tests-2] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-01-12 21:58:42 [TestNG-tests-2] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-01-12 21:58:42 [TestNG-tests-2] INFO  ExcelDataProviderTest - Logging application with Login Name: ['test.user.02'], Password: ['tesT@User01.26']
+2026-01-12 21:58:42 [TestNG-tests-2] INFO  HomePage - Navigating to Home Page: https://automationteststore.com/
+2026-01-12 21:58:44 [TestNG-tests-2] INFO  LoginPage - Navigating to Login Page: [[EdgeDriver: MicrosoftEdge on windows (82cff5f2d1b331c1c93dc5d259ee0081)] -> link text: Login or register]
+2026-01-12 21:58:44 [TestNG-tests-2] INFO  LoginPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (82cff5f2d1b331c1c93dc5d259ee0081)] -> link text: Login or register]
+2026-01-12 21:58:46 [TestNG-tests-2] INFO  LoginPage - Logging in user with email: test.user.02
+2026-01-12 21:58:46 [TestNG-tests-2] INFO  LoginPage - Typing 'test.user.02' into element: [[EdgeDriver: MicrosoftEdge on windows (82cff5f2d1b331c1c93dc5d259ee0081)] -> id: loginFrm_loginname]
+2026-01-12 21:58:46 [TestNG-tests-2] INFO  LoginPage - Typing 'tesT@User01.26' into element: [[EdgeDriver: MicrosoftEdge on windows (82cff5f2d1b331c1c93dc5d259ee0081)] -> name: password]
+2026-01-12 21:58:46 [TestNG-tests-2] INFO  LoginPage - Clicking on element: [[EdgeDriver: MicrosoftEdge on windows (82cff5f2d1b331c1c93dc5d259ee0081)] -> css selector: button[title='Login']]
+2026-01-12 21:58:48 [TestNG-tests-2] ERROR TestListener - TEST FAILED: multipleLoginTest
+2026-01-12 21:58:49 [TestNG-tests-2] INFO  TestListener - TEST SUITE FINISHED

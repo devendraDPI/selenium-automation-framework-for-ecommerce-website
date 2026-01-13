@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Automation Framework Suite" parallel="tests" thread-count="2">
+    <listeners>
+        <listener class-name="com.selenium.automation.framework.utils.TestListener"></listener>
+    </listeners>
+    <parameter name="browser" value="chrome"/>
+    <test name="Demo: Data Provider Test">
+        <classes>
+            <class name="com.selenium.automation.framework.tests.demo.DataProviderTest"></class>
+        </classes>
+    </test>
+    <test name="Demo: Priority, Groups, dependsOnMethods Test">
+        <classes>
+            <class name="com.selenium.automation.framework.tests.demo.PriorityGroupsDependsOnTest"></class>
+        </classes>
+    </test>
+    <test name="Demo: DataProvider">
+        <classes>
+            <class name="com.selenium.automation.framework.tests.demo.ExcelDataProviderTest"></class>
+        </classes>
+    </test>
+</suite>

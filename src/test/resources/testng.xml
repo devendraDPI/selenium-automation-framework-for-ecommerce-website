@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Automation Framework Suite" parallel="tests" thread-count="1">
+    <listeners>
+        <listener class-name="com.selenium.automation.framework.utils.TestListener"></listener>
+    </listeners>
+    <test name="Setup Test">
+        <classes>
+            <class name="com.selenium.automation.framework.tests.SetUpTest"></class>
+        </classes>
+    </test>
+    <test name="Flows Test">
+        <classes>
+            <class name="com.selenium.automation.framework.tests.RegisterFlowTest"></class>
+            <class name="com.selenium.automation.framework.tests.LoginFlowTest"></class>
+            <class name="com.selenium.automation.framework.tests.ProductCheckoutFlowTest"></class>
+            <class name="com.selenium.automation.framework.tests.LogoutFlowTest"></class>
+        </classes>
+    </test>
+    <test name="Complete User Flow">
+        <classes>
+            <class name="com.selenium.automation.framework.tests.CompleteUserWorkFlow"></class>
+        </classes>
+    </test>
+    <test name="Demo: Element Handling Demo Test">
+        <classes>
+            <class name="com.selenium.automation.framework.tests.demo.ElementHandlingTest"></class>
+            <class name="com.selenium.automation.framework.tests.demo.ActionsClassAdvancedInteractionsTest"></class>
+            <class name="com.selenium.automation.framework.tests.demo.AlertIFrameWindowsTest"></class>
+        </classes>
+    </test>
+    <test name="Demo: Wait Test">
+        <classes>
+            <class name="com.selenium.automation.framework.tests.demo.WaitTest"></class>
+        </classes>
+    </test>
+    <test name="Demo: Retry Test">
+        <classes>
+            <class name="com.selenium.automation.framework.tests.demo.RetryTest"></class>
+        </classes>
+    </test>
+    <test name="Demo: Selenium 4 Advanced Feature">
+        <classes>
+            <class name="com.selenium.automation.framework.tests.demo.SeleniumFeatureTest"></class>
+        </classes>
+    </test>
+</suite>
